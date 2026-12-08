@@ -1,14 +1,14 @@
 {% set name = "datalad-container" %}
 {% set pypiname = "datalad_container" %}
-{% set version = "1.2.5" %}
+{% set version = "1.2.8" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.io/packages/source/{{ pypiname[0] }}/{{ pypiname }}/{{ pypiname }}-{{ version }}.tar.gz
-  sha256: b721e71daf9b38fbb70b528198eabfadd9e0769a060cdfc32459fa8e6ac428e3
+  url: https://files.pythonhosted.org/packages/source/{{ pypiname[0] }}/{{ pypiname }}/{{ pypiname }}-{{ version }}.tar.gz
+  sha256: ecb27ff1558201f7273be79365d2b085f8135b4c827826c29738a186b21aa231
 
 build:
   number: 0
